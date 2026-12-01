@@ -16,7 +16,7 @@ app.use(cookieParser())
 app.use(morgan("dev"))
 
 app.use(cors({
-    origin: "http://perplexity-aii.vercel.app",
+    origin: "https://perplexity-aii.vercel.app",
     credentials: true
 }))
 
