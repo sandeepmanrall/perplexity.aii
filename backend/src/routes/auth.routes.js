@@ -50,7 +50,7 @@ authRouter.get('/google',
 authRouter.get('/google/callback',
     passport.authenticate('google', {
         session: false,
-        failureRedirect: config.NODE_ENV === "production" ? 'https://snitch-rb7o.onrender.com/login' : "http://localhost:5173/login"
+        failureRedirect: config.NODE_ENV === "production" ? 'https://perplexity-aii.vercel.app/login' : "http://localhost:5173/login"
     }),
     googleCallback
 );

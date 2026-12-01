@@ -229,7 +229,7 @@ export const googleCallback = async (req, res) => {
 
 
 
-        return res.redirect(config.NODE_ENV === "production" ? "https://snitch-jet.vercel.app/" : "http://localhost:5173/");
+        return res.redirect(config.NODE_ENV === "production" ? "https://perplexity-aii.vercel.app/" : "http://localhost:5173/");
 
     } catch (err) {
         console.log(err)
