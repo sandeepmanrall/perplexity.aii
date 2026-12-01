@@ -3,7 +3,7 @@ import React from 'react'
 
 const ContinueWithGoogle = () => {
     return (
-        <a href="http://localhost:3000/api/auth/google"
+        <a href="https://perplexity-ai-4.onrender.com/api/auth/google"
             className="flex items-center justify-center w-full bg-[#18181b] border border-white/[0.08] hover:border-[#31b8c6]/60 hover:bg-[#1a1a1e] px-4 py-2 text-xs font-medium text-zinc-300 hover:text-zinc-100 transition-all duration-200 rounded-lg focus:outline-none"
             style={{ letterSpacing: '0.02em' }}
         >
